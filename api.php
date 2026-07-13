@@ -9,10 +9,7 @@ set_exception_handler(function ($e) {
     exit;
 });
 
-// A partir do PHP 8.1 o mysqli passou a lançar exceção por padrão em vez de
-// apenas preencher $conn->connect_error, o que geraria uma página de erro em
-// HTML e quebraria o front-end quando o MySQL estiver desligado. Este ajuste
-// mantém o comportamento clássico, previsível, usado no restante do arquivo.
+
 if (function_exists('mysqli_report')) {
     mysqli_report(MYSQLI_REPORT_OFF);
 }
